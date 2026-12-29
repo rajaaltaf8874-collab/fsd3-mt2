@@ -1,4 +1,5 @@
-const API_URL = "http://localhost:5000/api/dashboard";
+const API_URL =
+  "https://campus-lost-found-backend-hte8.onrender.com/api/dashboard";
 
 // Get dashboard statistics
 export const getDashboardStats = async () => {

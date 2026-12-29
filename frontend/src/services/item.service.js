@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/items";
+const API_URL = "https://campus-lost-found-backend-hte8.onrender.com/api/items";
 
 // Get all items
 export const getAllItems = async () => {
